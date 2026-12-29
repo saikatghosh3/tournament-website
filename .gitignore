@@ -5,8 +5,15 @@ dist/
 build/
 *.log
 npm-debug.log*
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
+
+# Environment variables & secrets (added by GitHub Guardian)
+*.env
+!.env.example
+!.env.sample
+.envrc
+.venv/
+venv/
+config.bat
